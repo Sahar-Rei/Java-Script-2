@@ -1,1 +1,1 @@
-# Java-Script-2
+# Java Script Lesson 2 
